@@ -47,9 +47,9 @@
   - [카테고리 삭제 CRU'D' (REST API 적용)](https://github.com/coding-Benny/NTACT/blob/dev/manager/src/Admin/CategoryTable.js)
 
   - [메뉴 생성 'C'RUD (REST API 적용)](https://github.com/coding-Benny/NTACT/blob/dev/manager/src/Admin/AddMenu.js)
-  - [메뉴 조회 (REST API 적용)](https://github.com/coding-Benny/NTACT/blob/dev/manager/src/Admin/MenuTable.js)
-  - [메뉴 수정 (REST API 적용)](https://github.com/coding-Benny/NTACT/blob/dev/manager/src/Admin/MenuTable.js)
-  - [메뉴 삭제 (REST API 적용)](https://github.com/coding-Benny/NTACT/blob/dev/manager/src/Admin/MenuTable.js)
+  - [메뉴 조회 C'R'UD (REST API 적용)](https://github.com/coding-Benny/NTACT/blob/dev/manager/src/Admin/MenuTable.js)
+  - [메뉴 수정 CR'U'D (REST API 적용)](https://github.com/coding-Benny/NTACT/blob/dev/manager/src/Admin/MenuTable.js)
+  - [메뉴 삭제 CRU'D' (REST API 적용)](https://github.com/coding-Benny/NTACT/blob/dev/manager/src/Admin/MenuTable.js)
 
 
 - ### 기타
