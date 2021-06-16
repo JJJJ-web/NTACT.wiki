@@ -1,9 +1,10 @@
 # 역할
 
-- ### 팀장
+- **팀장**
 - Front End
 
-## 구현
+# 구현
+
 - ### 고객 페이지
 	*사용 라이브러리 : Axios, Ant Design, Socket.io, Redux, Swiper, react-router-dom, JWT, styled-components, ESLint, Prettier, Craco등*
 	
@@ -33,6 +34,8 @@
 
   - [실시간 메뉴 관리 페이지 구현 (REST API, Socket.io 적용)](https://github.com/coding-Benny/NTACT/blob/dev/manager/src/Shop/SituationManage.js)  
 
+  - [라우터 설정(react-router-dom 적용)](https://github.com/coding-Benny/NTACT/blob/dev/manager/src/Router.jsx)
+
   - [JWT토큰 만료, 비로그인 접근 예외처리, Socket 연결 구현](https://github.com/coding-Benny/NTACT/blob/dev/manager/src/App.js)
 
 - ### 관리자 페이지
@@ -57,14 +60,13 @@
 
 
 
-## 규칙
+# 규칙
 - Notion 팀 공간 제작
 - Notion 템플릿 제작
 - 회의 규칙, 회의록 양식, 칸반보드, 자료 양식, Team Board 제작
 
-## 기타 서포트
+# 기타 서포트
 -  프로젝트 주제 제안
 - 키워드 제시 등
 
 
----
