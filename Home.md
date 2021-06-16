@@ -6,7 +6,10 @@
 
 궁금하시다면 Notion으로 놀러오세요!
 
+➡ [GO README](https://github.com/coding-Benny/NTACT#readme)
+
 ➡ [Notion 구경하기](https://www.notion.so/NTACT-4bb3be33be4d4089bba1c33e07add1d1)
+
 
 <br />
 
