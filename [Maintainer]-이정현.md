@@ -12,6 +12,7 @@
 
 ## 인프라 구축
 - AWS EC2, AWS Route 53, AWS Certificate Manager를 이용하여 배포 환경 구축
+  - [Node.js 프로젝트 AWS에 올리기 — 인스턴스 생성부터 도메인 등록까지](https://steady-benny.medium.com/how-to-deploy-nodejs-project-to-aws-from-instance-creation-to-domain-registration-f835ffd3806e?source=friends_link&sk=7e5e57bb4865aeaa6f6bd45907c04de2)
 - AWS S3 연동하여 파일 업로드
 
 ## 규칙
