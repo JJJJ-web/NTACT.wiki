@@ -3,12 +3,12 @@
 ## 기능
 - 서버 구축
 - REST API 설계 및 구현
-  - 카테고리 조회/생성/삭제
-  - 메뉴 조회/생성/삭제
+  - [카테고리 조회/생성/삭제](https://github.com/coding-Benny/NTACT/tree/dev/server/api/category)
+  - [메뉴 조회/생성/삭제](https://github.com/coding-Benny/NTACT/tree/dev/server/api/menu)
     - S3 파일 업로드
-  - 주문 현황 조회
-  - 결제 및 환불 처리, 결제 내역 조회
-    - 아임포트 결제 모듈 이용
+  - [주문 상태별 현황 조회](https://github.com/coding-Benny/NTACT/commits/dev/server/api/order)
+  - [결제 및 환불 처리, 결제 내역 조회](https://github.com/coding-Benny/NTACT/tree/dev/server/api/payment)
+    - [아임포트](https://www.iamport.kr/) 결제 모듈 이용
 
 ## 인프라 구축
 - AWS EC2, AWS Route 53, AWS Certificate Manager를 이용하여 배포 환경 구축
