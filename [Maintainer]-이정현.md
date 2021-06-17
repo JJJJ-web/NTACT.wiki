@@ -11,9 +11,11 @@
 - AWS S3 연동하여 파일 업로드
 
 ## 규칙
-- Git workflow 도입 및 가이드
-- ESLint 설정
+- [Git workflow 도입 및 가이드](https://www.notion.so/Git-workflow-87526d505f8d4a439c8e57811e4e99ca)
+- [ESLint 설정](https://www.notion.so/ESLint-b95b13e14e7245f3be28473945cae875)
 
 ## 기타 서포트
-- Socket.io 공식 문서 번역
-- 키워드 제시 등
+- [Socket.io 공식 문서 번역](https://www.notion.so/Socket-f7243719af42478d8ccbe3cf0e26ef61)
+- 키워드 제시 및 링크 공유
+- 팀원 서포트 등
+  
