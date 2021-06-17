@@ -1,22 +1,33 @@
 # 역할
 
-## 구현
-- 고객 페이지(OAuth 2.0을 활용한 로그인, 메뉴판, 장바구니, 결제 및 내역)
-- 주방 페이지(로그인, 주문표 및 메뉴 관리)
-- 관리자 페이지(카테고리 및 메뉴 관리)
+## 기능
+- 실시간 주문 처리 및 메뉴 제어(Socket.io)
+- REST API 연동 (고객, 주방, 관리자)
+- 장바구니(Redux)
+- 로그인(JWT 및 sessionStorage 활용)
+- 구글 및 카카오 SNS 로그인(OAuth 2.0)
+- 결제 구현(아임포트 API)
+- 라우터 설정(react-router)
+
+## 구현 페이지
+- 고객 페이지
+  - 로그인 페이지
+  - 메뉴 페이지
+  - 장바구니 페이지
+  - 결제 페이지
+  - 결제 내역 페이지
+  - 결제 상세 내역 페이지
+
+- 주방 페이지
+  - 로그인 페이지
+  - 주문표 관리 페이지
+  - 실시간 메뉴상황 관리 페이지
+
+- 관리자 페이지
+  - 카테고리 및 메뉴 관리 페이지
 
 ## 기타
-- Icon 제작
-
-  <a href="https://github.com/coding-Benny/NTACT/blob/dev/client/public/logo192.png"><img src="https://github.com/coding-Benny/NTACT/blob/dev/client/public/logo192.png" alt="icon192" width="50"></a>
-
-- 로고 제작
-
-  <a href="https://github.com/coding-Benny/NTACT/blob/dev/client/public/logo-e30.png"><img src="https://github.com/coding-Benny/NTACT/blob/dev/client/public/logo-e30.png" alt="logo-e30"></a>
-
-  <a href="https://github.com/coding-Benny/NTACT/blob/dev/client/public/logo40.png"><img src="https://github.com/coding-Benny/NTACT/blob/dev/client/public/logo40.png" alt="logo40"></a>
-
-
-
-
+- Icon 및 로고 제작
+- Notion 팀 공간 제작, 템플릿 제작
+- 회의 규칙, 회의록 양식, 칸반보드, 자료 양식, Team Board 제작
 
